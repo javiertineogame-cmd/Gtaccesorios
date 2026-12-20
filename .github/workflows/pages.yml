@@ -27,6 +27,8 @@ jobs:
           curl -fsSL https://api.github.com/repos/javiertineogame-cmd/Gtaccesorios/tarball/main | tar -xz --strip-components=1 -C site
       - name: Setup Pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
