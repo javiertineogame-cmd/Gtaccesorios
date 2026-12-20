@@ -21,18 +21,16 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v5
-        with:
-          repository: javiertineogame-cmd/Gtaccesorios
-          ref: main
-          fetch-depth: 1
+      - name: Download public repository
+        run: |
+          mkdir site
+          curl -fsSL https://api.github.com/repos/javiertineogame-cmd/Gtaccesorios/tarball/main | tar -xz --strip-components=1 -C site
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: site
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
