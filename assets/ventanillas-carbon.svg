@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#454a54"/><stop offset="1" stop-color="#121419"/></linearGradient><pattern id="carbon" width="18" height="18" patternUnits="userSpaceOnUse"><rect width="18" height="18" fill="#17191d"/><path d="M0 0h9v9H0zm9 9h9v9H9z" fill="#34383e"/><path d="M9 0h9v9H9zM0 9h9v9H0z" fill="#22262b"/></pattern></defs>
+  <rect width="720" height="480" fill="url(#bg)"/>
+  <path d="M92 310l24-93q11-41 56-57l141-47q30-10 62 0l164 55q40 14 53 51l28 91z" fill="#20242a" stroke="#737a83" stroke-width="8"/>
+  <path d="M195 188l119-40q23-7 48 0l142 46 36 83H164z" fill="#13171d" stroke="#9098a1" stroke-width="6"/>
+  <path d="M107 203l202-62q28-9 56 0l210 67-13 25-200-62q-27-8-52 0L119 229z" fill="url(#carbon)" stroke="#a1a7ad" stroke-width="6"/>
+  <path d="M115 315h510" stroke="#a91420" stroke-width="8"/>
+  <circle cx="208" cy="315" r="42" fill="#0d0f12" stroke="#656c74" stroke-width="7"/><circle cx="531" cy="315" r="42" fill="#0d0f12" stroke="#656c74" stroke-width="7"/>
+</svg>

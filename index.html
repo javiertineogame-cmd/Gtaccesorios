@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GT Accesorios</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a class="brand" href="#" aria-label="GT Accesorios inicio">
+        <span class="brand-accent">GT</span><span>ACCESORIOS</span>
+      </a>
+      <button class="menu-button" type="button" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="#productos">Productos</a>
+        <a href="#categorias">Categorías</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="productos">
+        <div class="hero-copy">
+          <p class="eyebrow">Equipamiento premium</p>
+          <h1>Eleva tu experiencia al conducir</h1>
+          <p class="hero-text">Accesorios seleccionados para agregar estilo, confort y seguridad a tu vehículo.</p>
+          <a class="cta" href="#catalogo">Ver productos</a>
+        </div>
+      </section>
+
+      <section class="catalog" id="catalogo">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Nuestro catálogo</p>
+            <h2>Accesorios destacados</h2>
+          </div>
+          <div class="category-pills" id="categorias" aria-label="Filtros de categoría">
+            <button class="pill active" type="button" data-category="todos">Todos</button>
+            <button class="pill" type="button" data-category="interior">Interior</button>
+            <button class="pill" type="button" data-category="exterior">Exterior</button>
+            <button class="pill" type="button" data-category="iluminacion">Iluminación</button>
+            <button class="pill" type="button" data-category="accesorios">Accesorios</button>
+          </div>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card" data-category="exterior">
+            <div class="product-image zoomable" role="button" tabindex="0" aria-label="Ampliar foto de Reflectores LED" style="--image: url('assets/reflectores-led.svg')">
+            </div>
+            <div class="product-info">
+              <p class="product-category">Exterior</p>
+              <h3>Reflectores LED</h3>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="interior">
+            <div class="product-image zoomable" role="button" tabindex="0" aria-label="Ampliar foto de Cover de manubrios" style="--image: url('assets/cover-manubrios.svg')"></div>
+            <div class="product-info">
+              <p class="product-category">Interior</p>
+              <h3>Cover de manubrios</h3>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="interior">
+            <div class="product-image zoomable" role="button" tabindex="0" aria-label="Ampliar foto de Cover de tablero" style="--image: url('assets/cover-tablero.svg')"></div>
+            <div class="product-info">
+              <p class="product-category">Interior</p>
+              <h3>Cover de tablero</h3>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="iluminacion">
+            <div class="product-image zoomable" role="button" tabindex="0" aria-label="Ampliar foto de Luces para las pantallas" style="--image: url('assets/luces-pantalla.svg')"></div>
+            <div class="product-info">
+              <p class="product-category">Iluminación</p>
+              <h3>Luces para las pantallas</h3>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="accesorios">
+            <div class="product-image zoomable" role="button" tabindex="0" aria-label="Ampliar foto de Caperuza" style="--image: url('assets/caperuza.svg')"></div>
+            <div class="product-info">
+              <p class="product-category">Accesorios</p>
+              <h3>Caperuza</h3>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="exterior">
+            <div class="product-image zoomable" role="button" tabindex="0" aria-label="Ampliar foto de Ventanillas en fibra de carbono" style="--image: url('assets/ventanillas-carbon.svg')"></div>
+            <div class="product-info">
+              <p class="product-category">Exterior</p>
+              <h3>Ventanillas en fibra de carbono</h3>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contacto">
+      <a class="brand footer-brand" href="#"><span class="brand-accent">GT</span><span>ACCESORIOS</span></a>
+      <p>Estilo y rendimiento para tu vehículo.</p>
+    </footer>
+    <div class="lightbox" id="lightbox" hidden aria-modal="true" role="dialog" aria-label="Visor ampliado de imagen">
+      <button class="lightbox-close" type="button" aria-label="Cerrar visor">&times;</button>
+      <div class="lightbox-stage">
+        <img id="lightbox-image" alt="" />
+      </div>
+      <div class="zoom-controls" aria-label="Controles de zoom">
+        <button type="button" id="zoom-out" aria-label="Alejar">−</button>
+        <span id="zoom-level">100%</span>
+        <button type="button" id="zoom-in" aria-label="Acercar">+</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
